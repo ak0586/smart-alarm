@@ -1,0 +1,4 @@
+-keep class com.dexterous.** { *; }
+-keep class io.flutter.** { *; }
+-keep class com.google.firebase.** { *; }
+-dontwarn com.google.**

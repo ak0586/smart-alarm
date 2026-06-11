@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "183005650363",
+    "project_id": "smart-alarm-34d05",
+    "storage_bucket": "smart-alarm-34d05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183005650363:android:a106bda7ed5dfc0ce0f89e",
+        "android_client_info": {
+          "package_name": "com.kyvronix.smartAlarm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "183005650363-mbdh6d48a11t20bvm6pq5vf0f0qmn2qv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kyvronix.smartAlarm",
+            "certificate_hash": "808ccb1ac9ccf5da5feb3fd6012f9756e2986d1e"
+          }
+        },
+        {
+          "client_id": "183005650363-4ogcs4lii0g7revb2cntj5eib6pq7c1o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5VfGYmeeZdcf7wkC7WlOACWbgZ_eeYfE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "183005650363-4ogcs4lii0g7revb2cntj5eib6pq7c1o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
